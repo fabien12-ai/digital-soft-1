@@ -1,0 +1,6 @@
+{
+  "appId": "com.digitalsoft.app",
+  "appName": "Digital Soft",
+  "webDir": "www",
+  "bundledWebRuntime": false
+}
